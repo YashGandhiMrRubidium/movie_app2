@@ -1,6 +1,6 @@
 import React from 'react';
 import { View, Text, StyleSheet, TouchableOpacity, Alert } from 'react-native';
-import { useAuth } from '../../contexts/AuthContext';
+import { useAuth } from '../_layout';
 import { Ionicons } from '@expo/vector-icons';
 
 export default function ProfileScreen() {

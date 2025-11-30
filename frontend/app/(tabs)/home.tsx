@@ -1,7 +1,7 @@
 import React, { useEffect, useState } from 'react';
 import { View, Text, StyleSheet, FlatList, TouchableOpacity, Image, ActivityIndicator, Dimensions } from 'react-native';
 import { useRouter } from 'expo-router';
-import { getTrendingMovies, getImageUrl, Movie } from '../../services/tmdb';
+import { getTrendingMovies, getImageUrl, Movie } from '../../lib/tmdb';
 import { Ionicons } from '@expo/vector-icons';
 
 const { width } = Dimensions.get('window');
