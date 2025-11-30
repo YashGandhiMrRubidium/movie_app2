@@ -119,6 +119,7 @@ const styles = StyleSheet.create({
   content: {
     alignItems: 'center',
     paddingHorizontal: 32,
+    width: '100%',
   },
   icon: {
     marginBottom: 24,
@@ -133,20 +134,43 @@ const styles = StyleSheet.create({
     fontSize: 16,
     color: '#999',
     textAlign: 'center',
-    marginBottom: 48,
+    marginBottom: 32,
+  },
+  form: {
+    width: '100%',
+    maxWidth: 400,
+  },
+  input: {
+    backgroundColor: '#1a1a1a',
+    borderWidth: 1,
+    borderColor: '#333',
+    borderRadius: 8,
+    paddingHorizontal: 16,
+    paddingVertical: 14,
+    fontSize: 16,
+    color: '#fff',
+    marginBottom: 16,
   },
   button: {
     flexDirection: 'row',
     alignItems: 'center',
+    justifyContent: 'center',
     backgroundColor: '#fff',
     paddingVertical: 14,
     paddingHorizontal: 24,
     borderRadius: 8,
     gap: 12,
+    marginBottom: 16,
   },
   buttonText: {
     fontSize: 16,
     fontWeight: '600',
     color: '#000',
+  },
+  switchText: {
+    fontSize: 14,
+    color: '#999',
+    textAlign: 'center',
+    textDecorationLine: 'underline',
   },
 });
